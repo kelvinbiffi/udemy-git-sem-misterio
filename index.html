@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Lanchonete da Marina</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Lanchonete da Marina</h1>
+  <ul id="cardapio"></ul>
+  <p>Dois lanches e uma batata: <strong id="total">?</strong></p>
+  <script src="precos.js"></script>
+  <script src="pedido.js"></script>
+  <script>
+    document.querySelector('#cardapio').innerHTML =
+      Object.entries(precos).map(([nome, preco]) => `<li>${nome}: R$ ${preco}</li>`).join('');
+    document.querySelector('#total').textContent =
+      'R$ ' + aplicarDesconto(somar(['lanche', 'lanche', 'batata']));
+  </script>
+</body>
+</html>
