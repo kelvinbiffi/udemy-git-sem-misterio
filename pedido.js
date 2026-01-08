@@ -3,5 +3,5 @@ function somar(itens) {
 }
 
 function aplicarDesconto(total) {
-  return total;
+  return total >= 50 ? total * 0.9 : total;
 }
