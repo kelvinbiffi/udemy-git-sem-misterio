@@ -3,4 +3,5 @@ const precos = {
   batata: 12,
   suco: 9,
   pudim: 12,
+  milkshake: 18,
 };
